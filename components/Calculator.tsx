@@ -1,7 +1,6 @@
-import React, { useState, useEffect, useCallback, useRef } from 'react';
-import { Calculator as CalcIcon, Scale, Gem, Coins, RotateCcw, ChevronDown, ChevronUp } from 'lucide-react';
+import { Calculator as CalcIcon, ChevronDown, ChevronUp, Coins, Gem, RotateCcw, Scale } from 'lucide-react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { CalculationInput, CalculationResult } from '../types';
-import { GoldAssistant } from './GoldAssistant';
 import { GoldPriceSelector } from './GoldPriceSelector';
 
 const Calculator: React.FC = () => {
@@ -241,8 +240,6 @@ const Calculator: React.FC = () => {
               Đặt lại
             </button>
           </div>
-          
-          <GoldAssistant input={input} result={result} />
 
         </div>
       </div>
