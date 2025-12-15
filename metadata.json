@@ -1,0 +1,5 @@
+{
+  "name": "GoldCalc Pro",
+  "description": "Ứng dụng tính toán giá trị vàng chính xác dựa trên trọng lượng tổng, trọng lượng đá và giá thị trường, tích hợp trợ lý AI.",
+  "requestFramePermissions": []
+}
